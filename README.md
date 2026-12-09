@@ -51,13 +51,6 @@ Keybinds can be customized through the configuration menu.
 4. Launch Minecraft.
 5. Press C to zoom or F8 to open the settings menu.
 
-## Building from Source
-
-Make sure you have Rust and the Horizon mod development tools installed.
-
-```bash
-cargo horizon-mod build --wasm
-```
 
 ## Download
 
